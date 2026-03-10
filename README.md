@@ -47,7 +47,7 @@
 
 ![alt text](Capturar_2026_03_09_20_03_08_446.png)
 
-## Histórico de Combustível
+## Histórico de Combustível (Query)
 
 ![alt text](Capturar_2026_03_09_20_03_25_434.png)
 
